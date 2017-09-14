@@ -34,6 +34,6 @@ Register a callback to be called when a player release a key or mousebutton
 * player - ObjectRef  
 * key - string (can be "jump", "right", "left", "LMB", "RMB", "sneak", "aux1", "down" or "up")  
 ### Example:
-`controls.register_on_press(function(player, key)`  
+`controls.register_on_release(function(player, key)`  
 ` minetest.chat_send_all(player:get_player_name().." released the key "..key.."!"`)  
 `end)`
